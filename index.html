@@ -1,155 +1,243 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>LongBall Labs</title>
-
-  <!-- Favicons -->
-  <link href="images/favicon.jfif" rel="icon">
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600;1,700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
-    rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Nova
-  * Updated: Mar 10 2023 with Bootstrap v5.2.3
-  * Template URL: https://bootstrapmade.com/nova-bootstrap-business-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LongBall Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#121212}
+a{color:#2B7F1E}a:hover{color:#1F5E15}
+.navlinks a{color:#E8E8E8;text-decoration:none}
+.navlinks a:hover{color:#3DAE2B}
+.foot a{color:#A7A8A9;text-decoration:none}
+.foot a:hover{color:#3DAE2B}
+@media (max-width: 960px){.navlinks{order:3;width:100%;font-size:15px !important;gap:6px 20px !important}}
+@media (max-width: 640px){.brand-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.brand-grid > div{padding:16px !important;height:104px !important}}
+</style>
 </head>
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-W2HK3NBC6M"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-
-  function gtag() {
-    dataLayer.push(arguments);
-  }
-  gtag('js', new Date());
-
-  gtag('config', 'G-W2HK3NBC6M');
-</script>
-
-<body class="page-index">
-  <!-- ======= Header ======= -->
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
-
-      <a href="/" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="logo.jpg" alt="logo"> -->
-        <h1 class="d-flex align-items-center">LongBall Labs</h1>
-      </a>
-
-      <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
-      <i class="mobile-nav-toggle mobile-nav-hide d-none bi bi-x"></i>
-
-      <nav id="navbar" class="navbar">
-        <ul>
-          <li><a href="/" class="active">Home</a></li>
-          <li><a href="clients">MLB Clients</a></li>
-          <li><a href="team">Team</a></li>
-          <li><a href="details">Details</a></li>
-          <li><a href="partnerships">Partnerships</a></li>
-          <li><a href="news">In the News</a></li>
-          <li><a href="contact">Contact</a></li>
-        </ul>
-      </nav><!-- .navbar -->
-
-    </div>
-  </header><!-- End Header -->
-
-  <section id="hero" class="hero d-flex align-items-center">
-    <div class="container">
-      <div class="row">
-        <div class="col-xl-4">
-          <h2 data-aos="fade-up">No Two Bats Are The Same</h2>
-          <blockquote data-aos="fade-up" data-aos-delay="100">
-            <p>LongBall Labs provides a performance advantage by expanding on that simple truth. The
-              performance differences between identically labeled bats are more than you might imagine. Armed
-              with advanced bat data, our clients are converting fly outs to home runs.</p>
-          </blockquote>
-          <div class="d-flex" data-aos="fade-up" data-aos-delay="200">
-            <a href="details" class="btn-get-started">How it Works</a>
-            <a href="team" class="btn-get-started"><span>Our Team</span></a>
-          </div>
-        </div>
-        
-      </div>
-    </div>
-  </section><!-- End Hero Section -->
-
-
-
-  <main id="main">
-
-    <footer id="footer" class="footer">
-      <div class="footer-content">
-        <div class="container">
-          <div class="row gy-4">
-            <div class="col-lg- col-md-12 footer-info">
-              <a href="/" class="logo d-flex align-items-center">
-                <span>LongBall Labs</span>
-              </a>
-              <p>Get what you earned.</p>
-              <div class="social-links d-flex mt-3">
-                <a href="https://twitter.com/longballlabs1" class="twitter"><i class="bi bi-twitter"></i></a>
-                <a href="https://www.instagram.com/longballlabs/" class="instagram"><i class="bi bi-instagram"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-legal">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-12">
-              <div class="copyright">
-                &copy; Copyright <strong><span>LongBall Labs LLC</span></strong>. All Rights Reserved
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer><!-- End Footer -->
-
-
-    <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
-
-    <div id="preloader"></div>
-
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/aos/aos.js"></script>
-    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
-
-    <!-- Template Main JS File -->
-    <script src="assets/js/main.js"></script>
-
+<body>
+<div style="font-family: 'Barlow', system-ui, sans-serif; color: #1F1F1F; background: #FFFFFF; font-size: 17px; line-height: 1.55;">
+<header style="background: #121212; border-bottom: 1px solid #2A2A2A; position: sticky; top: 0; z-index: 10;">
+<div class="hdr" style="max-width: 1240px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px;">
+<a href="index.html" aria-label="LongBall Labs home" style="display: flex; align-items: center;"><img src="images/logo-longball-labs.png" alt="LongBall Labs" style="height: 52px; width: auto; display: block;"></a>
+<nav class="navlinks" style="display: flex; flex-wrap: wrap; gap: 8px 32px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 17px; letter-spacing: 0.08em; text-transform: uppercase;">
+<a href="how-it-works.html" style="padding: 6px 0;">How It Works</a>
+<a href="results.html" style="padding: 6px 0;">Results</a>
+<a href="clients.html" style="padding: 6px 0;">Clients</a>
+<a href="media.html" style="padding: 6px 0;">Media</a>
+<a href="manufacturers.html" style="padding: 6px 0;">For Manufacturers</a>
+<a href="about.html" style="padding: 6px 0;">About</a>
+</nav>
+<a href="about.html" style="background: #3DAE2B; color: #121212; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 17px; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 22px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Book a Demo</a>
+</div>
+</header>
+<section style="background: #121212; color: #FFFFFF; overflow: hidden;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 64px; align-items: center;">
+<div style="display: flex; flex-direction: column; gap: 28px;">
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.18em; text-transform: uppercase; color: #3DAE2B;"><span style="width: 32px; height: 3px; background: #3DAE2B; display: inline-block;"></span>Creating an on-field performance advantage</div>
+<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(56px, 7.5vw, 104px); line-height: 0.92; text-transform: uppercase; letter-spacing: -0.01em;">No two bats are <span style="color: #3DAE2B;">the same.</span></h1>
+<p style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.04em; text-transform: uppercase; color: #E8E8E8;">Analyze. Identify. Improve.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #C9C9C9; max-width: 540px;">Bats cut to the same spec leave the factory with different properties. LongBall Labs analyzes every bat in your shipment, scores it with our proprietary RIPz® Metric, and matches it to your swing, so you step into the box with your best bat every time.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px;">
+<a href="about.html" style="background: #3DAE2B; color: #121212; padding: 16px 30px; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Book a Live Demo</a>
+<a href="how-it-works.html" style="border: 2px solid #FFFFFF; color: #FFFFFF; padding: 14px 28px; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">See How It Works</a>
+</div>
+</div>
+<div style="position: relative;">
+<div style="position: absolute; top: -18px; right: -18px; width: 45%; height: 45%; border-top: 6px solid #3DAE2B; border-right: 6px solid #3DAE2B;"></div>
+<img src="images/home-hero.jpg" alt="MLB hitter at the plate with a LongBall Labs optimized bat, knob label inset" style="width: 100%; height: auto; display: block; position: relative;">
+</div>
+</div>
+<div style="border-top: 1px solid #2A2A2A; background: #1A1A1A;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 40px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px;">
+<div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 56px; line-height: 1; color: #3DAE2B;">4,000+</div><div style="font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: #C9C9C9;">Big league bats analyzed</div></div>
+<div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 56px; line-height: 1; color: #3DAE2B;">100+</div><div style="font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: #C9C9C9;">Flyouts converted to HR</div></div>
+<div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 56px; line-height: 1; color: #3DAE2B;">30+</div><div style="font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: #C9C9C9;">Bat brands involved</div></div>
+</div>
+</div>
+</section>
+<section style="background: #FFFFFF; border-bottom: 1px solid #E8E8E8;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px;">
+<a href="about.html" style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase; color: #2B7F1E; text-decoration: none;">As featured in</a>
+<a href="https://www.mlb.com/video/keenan-long-joins-mlb-now-to-discuss-baseball-bats" style="display: block;"><img src="images/logo-mlb-network.png" alt="MLB Network: Keenan Long joins MLB Now to discuss baseball bats" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.instagram.com/reel/DIUFToAOKHf/?cnvx=YjVhZDh3M3NjOXlx" style="display: block;"><img src="images/logo-sabr.png" alt="SABR" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.instagram.com/reel/DMGa1fry4Hf/?knvt=MXg3eWNoazBkMmJlMA==" style="display: block;"><img src="images/logo-driveline.png" alt="Driveline Baseball" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.instagram.com/reel/DI2PEhQTZkp/?avpt=MWIxZzVrcWMxd3hjNg==" style="display: block;"><img src="images/logo-baseball-bat-bros.png" alt="The Baseball Bat Bros" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.instagram.com/reel/DdCdvSUJxXj/?stkn=MW9sMmhjazlhazg1aQ%3D%3D" style="display: block;"><img src="images/logo-saberseminar.png" alt="Saberseminar: How MLB hitters are using advanced bat data from LongBall Labs" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.instagram.com/p/DH99kMguOUe/?knvt=aWZ4aXFubm53dWVp" style="display: block;"><img src="images/logo-rates-and-barrels.png" alt="The Athletic: Rates &amp; Barrels podcast" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<div style="flex-basis: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 40px;">
+<a href="https://www.instagram.com/longballlabs/reel/DI1MSsGu9Cl/" style="display: block;"><img src="images/logo-marquee.png" alt="Marquee Sports Network, Cubs Pregame Show" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.instagram.com/reel/DJ7Z-FTyGpw/?igsh=eWlwanBvN2xqdnp0" style="display: block;"><img src="images/logo-giants.png" alt="San Francisco Giants Pregame Show" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.instagram.com/reel/DIuD4zES6Jb/?igsh=OWVvYTBlN2Jra3Jh" style="display: block;"><img src="images/logo-as-cast.png" alt="A's Cast, Athletics Pregame Show" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.nytimes.com/athletic/2564253/2021/05/18/no-two-trees-are-alike-major-leaguers-find-that-their-bats-may-have-been-holding-them-back/" style="display: block;"><img src="images/logo-the-athletic.png" alt="The Athletic: No two trees are alike" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.si.com/mlb/bat-specialist-thinks-torpedo-bats-are-just-start-bat-science-changes" style="display: block;"><img src="images/logo-sports-illustrated.png" alt="Sports Illustrated: Bat specialist thinks torpedo bats are just the start of bat science changes" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+<a href="https://www.sportsbusinessjournal.com/Daily/Issues/2021/12/22/Technology/longball-labs-identifies-home-run-bats-and-fly-out-bats-and-several-major-leaguers-may-have-the-numbers-to-back-the-data-science-up/" style="display: block;"><img src="images/logo-sports-business-journal.png" alt="Sports Business Journal: LongBall Labs identifies home run bats" style="max-height: 52px; max-width: 150px; width: auto; height: auto; display: block;"></a>
+</div>
+</div>
+</section>
+<section style="background: #FFFFFF;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 56px;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 48px; align-items: end;">
+<div style="display: flex; flex-direction: column; gap: 20px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.18em; text-transform: uppercase; color: #2B7F1E;">The Problem</div>
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 64px); line-height: 0.98; text-transform: uppercase; color: #121212;">Bats cut to the<br>same spec have<br><span style="color: #2B7F1E;">different properties</span></h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px;">
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #444444;">A typical shipment to a big leaguer carries ½ to 1½ oz of barrel mass variance, and as little as ¼ oz changes exit velocity. Most hitters still pick their gamer by feel.</p>
+<div><a href="how-it-works.html" style="color: #2B7F1E; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; min-height: 44px;">Learn the science<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B7F1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+<div style="background: #121212; color: #FFFFFF; padding: 40px 36px; border-top: 6px solid #3DAE2B; display: flex; flex-direction: column; gap: 12px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: #A7A8A9;">Exit Velocity</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 80px; line-height: 1;">2–3 <span style="font-size: 32px; color: #3DAE2B;">mph</span></div>
+<div style="font-size: 16px; color: #C9C9C9;">Variance between bats in a single MLB shipment.</div>
+</div>
+<div style="background: #121212; color: #FFFFFF; padding: 40px 36px; border-top: 6px solid #3DAE2B; display: flex; flex-direction: column; gap: 12px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: #A7A8A9;">Batted Ball Distance</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 80px; line-height: 1;">8–18 <span style="font-size: 32px; color: #3DAE2B;">ft</span></div>
+<div style="font-size: 16px; color: #C9C9C9;">Gained by hitting with your optimal bat from the shipment.</div>
+</div>
+<div style="background: #121212; color: #FFFFFF; padding: 40px 36px; border-top: 6px solid #3DAE2B; display: flex; flex-direction: column; gap: 12px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: #A7A8A9;">Warning Track Flyouts</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 80px; line-height: 1;">10–15</div>
+<div style="font-size: 16px; color: #C9C9C9;">Hit by a typical MLB hitter each season that could be doubles, triples and home runs.</div>
+</div>
+</div>
+</div>
+</section>
+<section style="background: #121212; color: #FFFFFF;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 56px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 32px;">
+<div style="display: flex; flex-direction: column; gap: 20px; max-width: 720px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.18em; text-transform: uppercase; color: #3DAE2B;">How It Works</div>
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(32px, 5vw, 64px); line-height: 0.98; text-transform: uppercase; color: #FFFFFF;"><span style="color: #3DAE2B; display: block; white-space: nowrap;">Full service concierge.</span> We handle everything.</h2>
+</div>
+<div><a href="how-it-works.html" style="color: #3DAE2B; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; min-height: 44px;">See the full process<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3DAE2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+<div style="background: #1F1F1F; padding: 40px 36px; display: flex; flex-direction: column; gap: 20px;">
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#3DAE2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1.5"></circle></svg>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 44px; color: #3A3A3A;">01</div>
+</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 34px; text-transform: uppercase; color: #FFFFFF;">Test</div>
+<div style="font-size: 16px; color: #C9C9C9;">We collect performance data in a 20-minute batting cage test using two of your own bats.</div>
+</div>
+<div style="background: #1F1F1F; padding: 40px 36px; display: flex; flex-direction: column; gap: 20px;">
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#3DAE2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="M7 15l4-4 3 3 6-6"></path><path d="M15 8h5v5"></path></svg>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 44px; color: #3A3A3A;">02</div>
+</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 34px; text-transform: uppercase; color: #FFFFFF;">Optimize</div>
+<div style="font-size: 16px; color: #C9C9C9;">We use a proprietary process to determine exact bat parameters that optimize your swing speed and exit velocity.</div>
+</div>
+<div style="background: #1F1F1F; padding: 40px 36px; display: flex; flex-direction: column; gap: 20px;">
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#3DAE2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v10H2z"></path><path d="M14 10h4l3 3v3h-7"></path><circle cx="6" cy="18" r="2"></circle><circle cx="17" cy="18" r="2"></circle></svg>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 44px; color: #3A3A3A;">03</div>
+</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 34px; text-transform: uppercase; color: #FFFFFF;">Deliver</div>
+<div style="font-size: 16px; color: #C9C9C9;">We work directly with the bat brand to hit your optimal bat parameters resulting in bats made to a higher standard.</div>
+</div>
+</div>
+<p style="margin: 0; font-size: 17px; color: #C9C9C9;"><span style="color: #3DAE2B; font-weight: 700;">Keep your turning model.</span> Your optimal specs are built around the bat model you already swing, and every new shipment you receive is analyzed so you always know your gamers.</p>
+</div>
+</section>
+<section style="background: #FFFFFF;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 64px; align-items: center;">
+<div style="display: flex; flex-direction: column; gap: 24px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.18em; text-transform: uppercase; color: #2B7F1E;">Results</div>
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 64px); line-height: 0.98; text-transform: uppercase; color: #121212;">Converting flyouts into <span style="color: #2B7F1E;">home runs.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #444444;">A few feet is the difference between a warning track out and a trot around the bases. LBL-optimized hitters have gained 2.1 to 2.9 mph of exit velocity and converted 4 to 11 flyouts into home runs over a season.</p>
+<div><a href="results.html" style="color: #2B7F1E; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; min-height: 44px;">See the results<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B7F1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px;">
+<img src="images/ball-flight.jpg" alt="Ball flight comparison at a 400 foot wall: the optimal bat clears the fence, the non-optimal bat is caught at the track" style="width: 100%; height: auto; display: block;">
+<div style="font-size: 14px; color: #666666;">Same hitter, same swing. With and without the optimal bat.</div>
+</div>
+</div>
+</section>
+<section style="background: #F5F5F5;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 48px;">
+<div style="display: flex; flex-direction: column; gap: 20px; max-width: 760px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.18em; text-transform: uppercase; color: #2B7F1E;">Who We Work With</div>
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 64px); line-height: 0.98; text-transform: uppercase; color: #121212;">A Formula 1 approach to wood bats.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+<div style="background: #FFFFFF; border-top: 6px solid #3DAE2B; padding: 36px; display: flex; flex-direction: column; gap: 14px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 30px; text-transform: uppercase; color: #121212;">Professional Hitters</div>
+<div style="font-size: 16px; color: #444444; flex-grow: 1;">Analysis on how your bats perform for your swing to determine your optimal bat parameters.</div>
+<div><a href="how-it-works.html" style="color: #2B7F1E; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; min-height: 44px;">How it works<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B7F1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+<div style="background: #FFFFFF; border-top: 6px solid #3DAE2B; padding: 36px; display: flex; flex-direction: column; gap: 14px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 30px; text-transform: uppercase; color: #121212;">Bat Manufacturers</div>
+<div style="font-size: 16px; color: #444444; flex-grow: 1;">Production optimization. Build hitter-specific custom bats that optimize player performance.</div>
+<div><a href="manufacturers.html" style="color: #2B7F1E; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; min-height: 44px;">Partner with us<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B7F1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+<div style="background: #FFFFFF; border-top: 6px solid #3DAE2B; padding: 36px; display: flex; flex-direction: column; gap: 14px;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 30px; text-transform: uppercase; color: #121212;">Clubs &amp; Academies</div>
+<div style="font-size: 16px; color: #444444; flex-grow: 1;">LongBall Labs works under private contract with MLB clubs and supports data-driven player development programs.</div>
+<div><a href="about.html" style="color: #2B7F1E; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; min-height: 44px;">Start a conversation<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B7F1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+</div>
+</div>
+</section>
+<section style="background: #121212; color: #FFFFFF;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 48px;">
+<div style="display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center;">
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.18em; text-transform: uppercase; color: #3DAE2B;">Manufacturer Partnerships</div>
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 64px); line-height: 0.98; text-transform: uppercase; color: #FFFFFF;">The official bat optimization technology <span style="color: #3DAE2B; display: block;">of MLB clubs and leading bat brands</span></h2>
+</div>
+<div class="brand-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: #2A2A2A; border: 1px solid #2A2A2A;">
+<div style="background: #121212; height: 128px; display: flex; align-items: center; justify-content: center; padding: 24px;"><img src="images/logo-old-hickory.png" alt="Old Hickory" style="max-width: min(168px, 100%); max-height: 77px; height: auto; opacity: 0.85;"></div>
+<div style="background: #121212; height: 128px; display: flex; align-items: center; justify-content: center; padding: 24px;"><img src="images/logo-dove-tail.png" alt="Dove Tail Bats" style="max-width: min(168px, 100%); max-height: 77px; height: auto; opacity: 0.85;"></div>
+<div style="background: #121212; height: 128px; display: flex; align-items: center; justify-content: center; padding: 24px;"><img src="images/logo-tucci.png" alt="Tucci Lumber Co." style="max-width: min(168px, 100%); max-height: 77px; height: auto; opacity: 0.85;"></div>
+<div style="background: #121212; height: 128px; display: flex; align-items: center; justify-content: center; padding: 24px;"><img src="images/logo-overfly.png" alt="Overfly" style="max-width: min(168px, 100%); max-height: 77px; height: auto; opacity: 0.85;"></div>
+</div>
+<figure style="margin: 0 auto; max-width: 860px; display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center;">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#3DAE2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-1.5 5-4 6"></path><path d="M15 7h4v4c0 3-1.5 5-4 6"></path></svg>
+<blockquote style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.15; text-transform: uppercase; color: #FFFFFF;">Partnering with LongBall Labs allows us to take our bats to the next level.</blockquote>
+<figcaption style="font-size: 16px; color: #A7A8A9; letter-spacing: 0.06em; text-transform: uppercase;">Travis Copley, Old Hickory Bat Co.</figcaption>
+</figure>
+<div style="display: flex; justify-content: center;"><a href="manufacturers.html" style="color: #3DAE2B; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; min-height: 44px;">For manufacturers<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3DAE2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+</section>
+<section style="background: #3DAE2B; color: #121212;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 40px;">
+<div style="display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(36px, 4.4vw, 56px); line-height: 0.98; text-transform: uppercase; color: #121212;">Get what you earned.</h2>
+<p style="margin: 0; font-size: 19px; color: #121212; max-width: 620px;">Let our concierge bat service maximize your exit velocity for every at bat.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px;"><a href="about.html" style="background: #121212; color: #FFFFFF; padding: 16px 30px; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Book a Live Demo</a><a href="tel:+17738701968" style="border: 2px solid #121212; color: #121212; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; padding: 14px 28px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Call 773-870-1968</a></div>
+</div>
+</section>
+<footer class="foot" style="background: #121212; color: #A7A8A9;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 40px; display: flex; flex-direction: column; gap: 32px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 32px;">
+<img src="images/logo-longball-labs.png" alt="LongBall Labs" style="height: 64px; width: auto; display: block;">
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 16px; letter-spacing: 0.08em; text-transform: uppercase;">
+<a href="index.html">Home</a>
+<a href="how-it-works.html">How It Works</a>
+<a href="results.html">Results</a>
+<a href="clients.html">Clients</a>
+<a href="media.html">Media</a>
+<a href="manufacturers.html">For Manufacturers</a>
+<a href="about.html">About</a>
+</nav>
+<div style="display: flex; gap: 16px;">
+<a href="https://www.instagram.com/longballlabs" aria-label="LongBall Labs on Instagram" style="width: 44px; height: 44px; border: 1px solid #3A3A3A; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.5"></circle></svg></a>
+<a href="https://x.com/longballlabs1" aria-label="LongBall Labs on X" style="width: 44px; height: 44px; border: 1px solid #3A3A3A; display: flex; align-items: center; justify-content: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16"></path><path d="M20 4L4 20"></path></svg></a>
+</div>
+</div>
+<div style="border-top: 1px solid #2A2A2A; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px;">
+<div>© 2026 LongBall Labs LLC. All rights reserved. Park Ridge, Illinois.</div>
+<div>RIPz® is a registered trademark of LongBall Labs.</div>
+</div>
+</div>
+</footer>
+</div>
 </body>
-
 </html>
