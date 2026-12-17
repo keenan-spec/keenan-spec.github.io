@@ -136,7 +136,7 @@ a{color:#2B7F1E}a:hover{color:#1F5E15}
 <div style="display: flex; align-items: center; gap: 12px; min-height: 44px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Park Ridge, Illinois</div>
 </div>
 </div>
-<form id="demo-form" action="https://formsubmit.co/keenan@lblbaseball.com" method="POST" style="background: #121212; color: #FFFFFF; padding: 40px; display: flex; flex-direction: column; gap: 20px;">
+<form id="demo-form" action="https://formsubmit.co/4bada79c02f7e9990adaf0cf80623126" method="POST" style="background: #121212; color: #FFFFFF; padding: 40px; display: flex; flex-direction: column; gap: 20px;">
 <div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 30px; text-transform: uppercase;">Request a Demo</div>
 <input type="hidden" name="_subject" value="New demo request from lblbaseball.com">
 <input type="hidden" name="_template" value="table">
@@ -205,7 +205,7 @@ a{color:#2B7F1E}a:hover{color:#1F5E15}
     btn.disabled = true;
     btn.textContent = 'Sending...';
     status.style.display = 'none';
-    fetch('https://formsubmit.co/ajax/keenan@lblbaseball.com', {
+    fetch('https://formsubmit.co/ajax/4bada79c02f7e9990adaf0cf80623126', {
       method: 'POST',
       headers: { 'Accept': 'application/json' },
       body: new FormData(form)
@@ -221,7 +221,7 @@ a{color:#2B7F1E}a:hover{color:#1F5E15}
       form.reset();
       show('Thanks! Your request was sent. We will be in touch shortly.', true);
     }).catch(function (err) {
-      show('Sorry, your request could not be sent (' + (err && err.message ? err.message : 'network error') + '). Please call or text 773-870-1968, or email keenan@lblbaseball.com.', false);
+      show('Sorry, your request could not be sent (' + (err && err.message ? err.message : 'network error') + '). Please call or text 773-870-1968.', false);
     }).then(function () {
       btn.disabled = false;
       btn.textContent = label;
