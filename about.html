@@ -210,14 +210,18 @@ a{color:#2B7F1E}a:hover{color:#1F5E15}
       headers: { 'Accept': 'application/json' },
       body: new FormData(form)
     }).then(function (r) {
-      return r.json().then(function (d) {
-        if (!r.ok || String(d.success) !== 'true') throw new Error(d.message || 'Send failed');
+      return r.text().then(function (t) {
+        var d = {};
+        try { d = JSON.parse(t); } catch (err) {}
+        if (!r.ok || String(d.success) !== 'true') {
+          throw new Error((d.message || ('Error ' + r.status)));
+        }
       });
     }).then(function () {
       form.reset();
       show('Thanks! Your request was sent. We will be in touch shortly.', true);
-    }).catch(function () {
-      show('Sorry, something went wrong. Please call or text 773-870-1968, or email keenan@lblbaseball.com.', false);
+    }).catch(function (err) {
+      show('Sorry, your request could not be sent (' + (err && err.message ? err.message : 'network error') + '). Please call or text 773-870-1968, or email keenan@lblbaseball.com.', false);
     }).then(function () {
       btn.disabled = false;
       btn.textContent = label;
